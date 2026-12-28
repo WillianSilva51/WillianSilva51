@@ -67,7 +67,10 @@ Sou Willian Silva, estudante de Ciência da Computação e desenvolvedor Full-St
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/WillianSilva51/WillianSilva51/output/github-contribution-grid-snake.svg" width="100%" alt="Snake animation" loading="lazy" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WillianSilva51/WillianSilva51/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/WillianSilva51/WillianSilva51/output/snake-light.svg" width="100%" alt="Cobrinha percorrendo o gráfico de contribuições" loading="lazy" />
+  </picture>
 </p>
 
 ## 📬 CONTATO
@@ -80,12 +83,12 @@ Sou Willian Silva, estudante de Ciência da Computação e desenvolvedor Full-St
 
 <p align="center">
   <a href="mailto:antonio.willian051@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img height="38" src="https://img.shields.io/badge/Gmail-171717?style=for-the-badge&logo=gmail&logoColor=D96A63" alt="Gmail" loading="lazy" />
+    <img height="40" src="https://img.shields.io/badge/Gmail-171717?style=for-the-badge&logo=gmail&logoColor=D96A63" alt="Gmail" loading="lazy" />
   </a>
   <a href="https://www.linkedin.com/in/williansilva51" target="_blank" rel="noopener noreferrer">
-    <img height="38" src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=F1F0EB" alt="LinkedIn" loading="lazy" />
+    <img height="40" src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=F1F0EB" alt="LinkedIn" loading="lazy" />
   </a>
   <a href="https://leetcode.com/williansilva51/" target="_blank" rel="noopener noreferrer">
-    <img height="38" src="https://img.shields.io/badge/LeetCode-171717?style=for-the-badge&logo=leetcode&logoColor=D96A63" alt="LeetCode" loading="lazy" />
+    <img height="40" src="https://img.shields.io/badge/LeetCode-171717?style=for-the-badge&logo=leetcode&logoColor=D96A63" alt="LeetCode" loading="lazy" />
   </a>
 </p>

@@ -85,12 +85,12 @@ Right now, I'm diving deeper into software architecture, security, AWS, and fron
 
 <p align="center">
   <a href="mailto:antonio.willian051@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img height="40" src="https://img.shields.io/badge/Gmail-171717?style=for-the-badge&logo=gmail&logoColor=D96A63" alt="Gmail" loading="lazy" />
+    <img height="42" src="https://img.shields.io/badge/Gmail-171717?style=for-the-badge&logo=gmail&logoColor=D96A63" alt="Gmail" loading="lazy" />
   </a>
   <a href="https://www.linkedin.com/in/williansilva51" target="_blank" rel="noopener noreferrer">
-    <img height="40" src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=F1F0EB" alt="LinkedIn" loading="lazy" />
+    <img height="42" src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=F1F0EB" alt="LinkedIn" loading="lazy" />
   </a>
   <a href="https://leetcode.com/williansilva51/" target="_blank" rel="noopener noreferrer">
-    <img height="40" src="https://img.shields.io/badge/LeetCode-171717?style=for-the-badge&logo=leetcode&logoColor=D96A63" alt="LeetCode" loading="lazy" />
+    <img height="42" src="https://img.shields.io/badge/LeetCode-171717?style=for-the-badge&logo=leetcode&logoColor=D96A63" alt="LeetCode" loading="lazy" />
   </a>
 </p>

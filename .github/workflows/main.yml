@@ -29,8 +29,8 @@ jobs:
         with:
           github_user_name: WillianSilva51
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/snake-dark.svg?color_snake=#F1F0EB&color_dots=#171717,#4A1211,#801614,#D96A63,#F08A82
+            dist/snake-light.svg?color_snake=#171717&color_dots=#EBEDF0,#F6C4C0,#F08A82,#D96A63,#801614
           
           
       # push the content of <build_dir> to a branch

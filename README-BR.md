@@ -14,7 +14,7 @@
 
 <img src="./assets/terminal.svg" align="right" width="50%" alt="terminal com informações do desenvolvedor" />
 
-Estudo Ciência da Computação na UFC (7º semestre) e foco em desenvolvimento backend com Java, Spring Boot, Python e FastAPI. Nos meus projetos lido com APIs REST, mensageria assíncrona, cache e CI/CD, sempre buscando levar o código até produção.
+Estudo Ciência da Computação na UFC (7º semestre) e foco em desenvolvimento Full-Stack com Java, Spring Boot, Python e FastAPI. Nos meus projetos lido com APIs REST, mensageria assíncrona, cache e CI/CD, sempre buscando levar o código até produção.
 
 No momento estou aprofundando arquitetura de software, segurança, AWS e frontend.
 

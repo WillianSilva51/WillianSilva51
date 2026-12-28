@@ -14,7 +14,7 @@
 
 <img src="./assets/terminal.svg" align="right" width="50%" alt="Terminal with developer profile information" />
 
-I study Computer Science at UFC (7th semester) and focus on backend development with Java, Spring Boot, Python, and FastAPI. In my projects, I work with REST APIs, asynchronous messaging, caching, and CI/CD, always aiming to ship code to production.
+I study Computer Science at UFC (7th semester) and focus on Full-Stack development with Java, Spring Boot, Python, and FastAPI. In my projects, I work with REST APIs, asynchronous messaging, caching, and CI/CD, always aiming to ship code to production.
 
 Right now, I'm diving deeper into software architecture, security, AWS, and frontend development.
 

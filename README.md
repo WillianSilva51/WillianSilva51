@@ -1,105 +1,91 @@
-<img src="https://raw.githubusercontent.com/WillianSilva51/WillianSilva51/output/github-contribution-grid-snake.svg" alt="Snake animation">
+<p align="right">
+  <b>EN-US</b> · <a href="./README-BR.md">PT-BR</a>
+</p>
 
-<div align="center">
-    <img align="right" height="250px" src="https://raw.githubusercontent.com/WillianSilva51/WillianSilva51/main/assets/luffy.gif" alt="Luffy GIF">
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Willian Silva - Full-Stack Developer" />
+</p>
 
-  <h1>
-        Willian Silva
-        <img src="https://images.emojiterra.com/google/noto-emoji/animated-emoji/1f525.gif" width="40px" alt="fire emoji" loading="lazy">
-  </h1>
+<p align="center">
+  <img src="./assets/tech-marquee.svg" width="100%" alt="Java, Spring Boot, Python, FastAPI, PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, AWS" />
+</p>
 
-  <p>
-        <strong>Estudante de Ciência da Computação na UFC (6º Semestre) | Desenvolvedor Full Stack em Formação</strong>
-        <br><br>
-        <i>(PT-BR) Construindo aplicações backend robustas e explorando IA para automação e desenvolvimento de software. <b>Criador do Zaldo Bot</b> e apaixonado por otimizar processos através do código.</i>
-        <br>
-        <i>(EN-US) Building robust backend applications and exploring AI for automation and software development. <b>Creator of Zaldo Bot</b> and passionate about optimizing processes through code.</i>
-  </p>
-</div>
+## 🔥 ABOUT ME
 
-## 🚀 Projetos em Destaque
-<div align="center">
-    <a href="https://github.com/WillianSilva51/Zaldo" target="_blank" rel="noopener noreferrer">
-        <img align="center" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=WillianSilva51&repo=Zaldo&theme=radical&border_radius=10" alt="Zaldo - Bot de gerenciamento financeiro pessoal" loading="lazy"/>
-    </a>
-    <a href="https://github.com/WillianSilva51/Finfrases" target="_blank" rel="noopener noreferrer">
-        <img align="center" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=WillianSilva51&repo=Finfrases&theme=radical&border_radius=10" alt="FinFrases - Aplicação web de frases" loading="lazy"/>
-    </a>
-</div>
+<img src="./assets/terminal.svg" align="right" width="50%" alt="Terminal with developer profile information" />
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" loading="lazy" aria-hidden="true">
-</div>
+I'm Willian Silva, a Computer Science student and Full-Stack developer focused on building scalable and efficient solutions. I have experience across a range of technologies and I'm always eager to learn new skills. Lately, I've been focusing on software architecture, security, DevOps, and cloud.
 
-<details>
-    <summary><b>🛠️ Tech Stack</b> (Clique para expandir)</summary>
-    <h4>🚀 Backend</h4>
-    <p>
-        <a href="https://skillicons.dev">
-            <img src="https://skillicons.dev/icons?i=java,spring,postgres,mongodb,redis,docker&perline=10" loading="lazy"/>
-        </a>
-    </p>
-    <h4>🪟 Frontend</h4>
-    <p>
-        <a href="https://skillicons.dev">
-            <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs&perline=10" loading="lazy"/>
-        </a>
-    </p>
-    <h4>🌱 Atualmente Aprofundando</h4>
-    <p>
-        <i>Arquitetura de Software • Segurança • DevOps • Cloud</i><br>
-        <a href="https://skillicons.dev">
-            <img src="https://skillicons.dev/icons?i=spring,python,fastapi,aws,bash,linux&perline=10" loading="lazy"/>
-        </a>
-        </p>
-    <h4>💻 Ferramentas & Ambiente</h4>
-    <p>
-        <a href="https://skillicons.dev">
-            <img src="https://skillicons.dev/icons?i=vscode,idea,git,github,notion,postman,linux&perline=10" loading="lazy"/>
-        </a>
-    </p>
-</details>
+<br clear="both">
 
-<details>
-  <summary><b>📊 Estatísticas no GitHub</b> (Clique para expandir)</summary>
-  <br>
-  
-  <div align="center">
-    <table border="0">
-      <tr>
-        <td width="55%" align="center">
-          <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=WillianSilva51&theme=radical&show_icons=true&include_all_commits=true&count_private=true" height="190px" alt="Estatísticas do Github" loading="lazy"/>
-        </td>
-        <td width="55%" align="center">
-          <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=WillianSilva51&layout=compact&langs_count=7&theme=radical" height="190px" alt="Linguagens mais usadas" loading="lazy"/>
-        </td>
-      </tr>
-    </table>
-    <table border="0">
-      <tr>
-        <td width="100%" align="center">
-          <img src="https://streak-stats.demolab.com/?user=WillianSilva51&theme=radical&hide_border=false&date_format=j%20M%5B%20Y%5D" height="180px" alt="Sequência de Contribuições" loading="lazy"/>
-        </td>
-      </tr>
-    </table>
-  </div>
-</details>
+## 🚀 PROJECTS
 
-## 📫 Contate-me
+### Featured Solutions
 
-<div align="center">
-  <img loading="lazy" src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="Ilustração de um notebook" width="300px">
-  <br>
-    
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=800&color=6407F7&vCenter=true&width=800&lines=%F0%9F%92%AC+Aberto+a+oportunidades+de+est%C3%A1gio+ou+projetos+colaborativos!;+Sinta-se+%C3%A0+vontade+para+se+conectar+ou+tirar+alguma+d%C3%BAvida!+%F0%9F%98%89)](https://git.io/typing-svg)
-  
+<p align="center">
+  <a href="https://github.com/WillianSilva51/Zaldo" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/project-zaldo.svg" width="49%" alt="Zaldo - Personal finance bot built with Hexagonal Architecture" />
+  </a>
+  <a href="https://github.com/WillianSilva51/Finfrases" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/project-finfrases.svg" width="49%" alt="FinFrases - FastAPI service with Redis and RabbitMQ" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/WillianSilva51/Linkr" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/project-linkr.svg" width="49%" alt="Linkr - URL shortener API with JWT and RBAC" />
+  </a>
+  <a href="https://github.com/WillianSilva51?tab=repositories" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/project-more.svg" width="49%" alt="View all repositories on GitHub" />
+  </a>
+</p>
+
+## 💻 STACK
+
+### Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,postgres,mongodb,redis,rabbitmq" height="40" alt="java, spring, python, fastapi, postgres, mongodb, redis, rabbitmq" loading="lazy" />
+</p>
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,vite" height="40" alt="html, css, js, ts, react, nodejs, vite" loading="lazy" />
+</p>
+
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,idea,git,github,postman,docker,linux,aws" height="40" alt="vscode, idea, git, github, postman, docker, linux, aws" loading="lazy" />
+</p>
+
+## 📊 STATS
+
+<p align="center">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=WillianSilva51&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D0D0D&title_color=D96A63&icon_color=F08A82&text_color=F1F0EB&border_color=303030&border_radius=12" height="165" alt="GitHub stats" loading="lazy" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=WillianSilva51&layout=compact&langs_count=7&bg_color=0D0D0D&title_color=D96A63&text_color=F1F0EB&border_color=303030&border_radius=12" height="165" alt="Most used languages" loading="lazy" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WillianSilva51/WillianSilva51/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation" loading="lazy" />
+</p>
+
+## 📬 CONTACT
+
+<p align="center">
+  <a href="mailto:antonio.willian051@gmail.com">
+    <img src="./assets/footer-cta.svg" width="100%" alt="Let's build something scalable - contact" />
+  </a>
+</p>
+
+<p align="center">
   <a href="mailto:antonio.willian051@gmail.com" target="_blank" rel="noopener noreferrer">
-      <img height="45px" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+    <img height="38" src="https://img.shields.io/badge/Gmail-171717?style=for-the-badge&logo=gmail&logoColor=D96A63" alt="Gmail" loading="lazy" />
   </a>
   <a href="https://www.linkedin.com/in/williansilva51" target="_blank" rel="noopener noreferrer">
-      <img height="45px" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+    <img height="38" src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=F1F0EB" alt="LinkedIn" loading="lazy" />
   </a>
   <a href="https://leetcode.com/williansilva51/" target="_blank" rel="noopener noreferrer">
-      <img height="45px" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
+    <img height="38" src="https://img.shields.io/badge/LeetCode-171717?style=for-the-badge&logo=leetcode&logoColor=D96A63" alt="LeetCode" loading="lazy" />
   </a>
-</div>
+</p>

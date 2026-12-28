@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 222" width="100%" role="img" aria-label="Let&#39;s build something scalable">
+  <defs>
+    <clipPath id="ctaClip"><rect width="1200" height="222" rx="16" /></clipPath>
+    <radialGradient id="ctaGlow" cx="50%" cy="112%" r="64%">
+      <stop offset="0%" stop-color="#F08A82" stop-opacity="0.52" />
+      <stop offset="28%" stop-color="#D96A63" stop-opacity="0.62" />
+      <stop offset="56%" stop-color="#801614" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#0D0D0D" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="ctaGrid" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 52 0 L 0 0 0 52" fill="none" stroke="#F1F0EB" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+    <style>
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#ctaClip)">
+    <rect width="1200" height="222" fill="#0D0D0D" />
+    <rect width="1200" height="222" fill="url(#ctaGrid)" />
+    <rect width="1200" height="222" fill="url(#ctaGlow)" />
+
+    <text x="600" y="76" text-anchor="middle" class="sans" font-size="34" font-weight="600" fill="#F1F0EB" letter-spacing="-0.8">Let's build something scalable.</text>
+    <text x="600" y="108" text-anchor="middle" class="sans" font-size="14.5" fill="#F1F0EB" fill-opacity="0.78">Open to Full-Stack internship opportunities and collaborative projects.</text>
+
+    <g transform="translate(362, 134)">
+      <rect width="476" height="48" rx="9" fill="#F1F0EB" />
+      <text x="20" y="29" class="mono" font-size="13" fill="#4A4A4A">antonio.willian051@gmail.com</text>
+      <rect x="312" y="6" width="158" height="36" rx="6" fill="#111418" />
+      <text x="391" y="28.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#F1F0EB">Let's talk ↗</text>
+    </g>
+  </g>
+  <rect x="0.6" y="0.6" width="1198.8" height="220.8" rx="16" fill="none" stroke="#303030" stroke-width="1.2" />
+</svg>

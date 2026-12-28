@@ -14,7 +14,9 @@
 
 <img src="./assets/terminal.svg" align="right" width="50%" alt="terminal com informações do desenvolvedor" />
 
-Sou Willian Silva, estudante de Ciência da Computação e desenvolvedor Full-Stack com foco em criar soluções escaláveis e eficientes. Tenho experiência em diversas tecnologias e estou sempre buscando aprender novas habilidades. Ultimamente tenho me dedicado a estudar arquitetura de software, segurança, DevOps e cloud.
+Estudo Ciência da Computação na UFC (7º semestre) e foco em desenvolvimento backend com Java, Spring Boot, Python e FastAPI. Nos meus projetos lido com APIs REST, mensageria assíncrona, cache e CI/CD, sempre buscando levar o código até produção.
+
+No momento estou aprofundando arquitetura de software, segurança, AWS e frontend.
 
 <br clear="both">
 
